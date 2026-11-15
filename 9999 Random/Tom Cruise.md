@@ -61,12 +61,3 @@ The photos below are from Aero India, Yelahanka. The C-130J with “Bhartiya Vay
 
 ![](https://raw.githubusercontent.com/apvshuk/blog-content/refs/heads/main/.github/images/11.jpeg)
 
-![](https://raw.githubusercontent.com/apvshuk/blog-content/refs/heads/main/.github/images/12.jpeg)
-
-![](https://raw.githubusercontent.com/apvshuk/blog-content/refs/heads/main/.github/images/13.jpeg)
-
-![](https://raw.githubusercontent.com/apvshuk/blog-content/refs/heads/main/.github/images/14.jpeg)
-
-![](https://raw.githubusercontent.com/apvshuk/blog-content/refs/heads/main/.github/images/15.jpeg)
-
-![](https://raw.githubusercontent.com/apvshuk/blog-content/refs/heads/main/.github/images/16.jpeg)
