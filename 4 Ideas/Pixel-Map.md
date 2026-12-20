@@ -1,3 +1,13 @@
+---
+slug: 'pixel-map'
+title: 'Pixel Map Social Network'
+status: 'OPEN'
+tags: []
+excerpt:
+    ''
+completed: false
+---
+
 # Campus Pixel Map — Complete Project Summary
 
 ## 1. Concept
