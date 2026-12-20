@@ -164,14 +164,8 @@
       "children": [
         {
           "type": "file",
-          "name": "Pixel-Map.md",
-          "path": "4 Ideas/Pixel-Map.md",
-          "slug": "pixel-map",
-          "title": "Pixel Map Social Network",
-          "status": "OPEN",
-          "tags": [],
-          "excerpt": "",
-          "completed": false
+          "name": "Pixel-Map.md.temp",
+          "path": "4 Ideas/Pixel-Map.md.temp"
         }
       ]
     },
