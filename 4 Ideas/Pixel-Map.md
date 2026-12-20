@@ -71,7 +71,7 @@
 | Messaging | MQTT (zone-based pub/sub) |
 
 ## 11. Team
-- One founder, one co-founder (a close friend).
+- One founder, one co-founder.
 - Plan to grow into a broader team — programmers, artists, and musicians, not just engineers.
 
 ## 12. Open / Missing
